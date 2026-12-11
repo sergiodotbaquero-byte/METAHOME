@@ -378,7 +378,7 @@
   .escalera .barra-final {
     display: none;
   }
-  @media (width >= 64rem) {
+  @media (width >= 48rem) {
     .escalera > li {
       padding-top: calc(var(--paso) * var(--sube, 0));
     }

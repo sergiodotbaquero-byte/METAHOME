@@ -15,9 +15,13 @@ export const site = {
   /** Correo de contacto. Mientras sea null, la página muestra «[tu correo]». */
   email: null as string | null,
   city: "Pereira, Colombia",
+  /**
+   * Las fotos van en public/equipo/ (vertical, 5 : 7, 800 × 1120 px, la cara en la mitad de arriba).
+   * Sin foto, la escarapela muestra las iniciales.
+   */
   founders: [
-    { name: "Sergio Baquero", role: "Cofundador" },
-    { name: "Santiago Guerra Puertas", role: "Cofundador" },
+    { name: "Santiago Guerra Puertas", role: "Cofundador", photo: "/equipo/santiago-guerra.webp" as string | undefined },
+    { name: "Sergio Baquero", role: "Cofundador", photo: "/equipo/sergio-baquero.webp" as string | undefined },
   ],
 }
 

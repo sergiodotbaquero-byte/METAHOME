@@ -59,9 +59,8 @@ export function Hero() {
   }, [])
 
   const goToProject = React.useCallback((i: number) => {
+    // El portafolio abre la vista del proyecto encima de la página.
     window.dispatchEvent(new CustomEvent(PROJECT_EVENT, { detail: heroTunnel[i].projectId }))
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches
-    document.getElementById("trabajo")?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" })
   }, [])
 
   return (

@@ -39,9 +39,9 @@ export function Process() {
           title="Primero el problema. Después la tecnología."
         />
 
-        <Escalera className="mt-16 grid gap-14 md:mt-24 lg:grid-cols-3 lg:gap-0">
+        <Escalera className="mt-16 grid gap-14 md:mt-24 md:grid-cols-3 md:gap-0">
           {niveles.map((nivel, i) => (
-            <li key={nivel.n} className="lg:pr-10" style={{ "--sube": niveles.length - 1 - i } as React.CSSProperties}>
+            <li key={nivel.n} className="md:pr-6 lg:pr-10" style={{ "--sube": niveles.length - 1 - i } as React.CSSProperties}>
               <p className="type-label text-label">Nivel {nivel.n}</p>
               <div className="escalon relative mt-4 h-px">
                 <span aria-hidden="true" className="trazo absolute inset-0 bg-niebla/30" />

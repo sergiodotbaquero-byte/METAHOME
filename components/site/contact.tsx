@@ -39,9 +39,7 @@ export function Contact() {
                 >
                   {site.email}
                 </a>
-              ) : (
-                <span className="type-crumb text-gris-texto">[tu correo]</span>
-              )}
+              ) : null}
             </div>
             <dl className="type-crumb mt-12 grid max-w-md grid-cols-[6.5rem_1fr] gap-y-3 border-t border-white/[0.08] pt-6 text-gris-texto">
               <dt>whatsapp</dt>

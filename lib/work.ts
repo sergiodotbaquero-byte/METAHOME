@@ -158,3 +158,6 @@ export const heroTunnel: TunnelShot[] = tunnelPicks.map(([projectId, file, view]
     alt: `${project.name} en el celular: ${view}`,
   }
 })
+
+/** Las capturas de celular de un proyecto (las del túnel), para la vista del proyecto. */
+export const phoneShotsFor = (projectId: string) => heroTunnel.filter((s) => s.projectId === projectId)
